@@ -58,6 +58,11 @@ header .wrap { display: flex; align-items: center; justify-content: space-betwee
 .speed span { font-weight: 600; line-height: 1.35; }
 .hero .ctas { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
 
+/* Promo video */
+.promo { padding-bottom: clamp(40px, 6vw, 72px); }
+.promo h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); font-weight: 700; margin-bottom: 20px; }
+.promo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--tint); border: 1.5px solid var(--mint); border-radius: 12px; }
+
 .calc { background: var(--tint); border: 1.5px solid var(--mint); border-radius: 12px; padding: 26px; min-width: 0; position: relative; }
 .calc::after { content: ""; position: absolute; left: 24px; right: 40%; bottom: -5px; height: 8px; background: var(--pink); border-radius: 0; }
 .calc label { font: 600 0.95rem var(--display); display: block; margin-bottom: 8px; }
